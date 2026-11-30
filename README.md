@@ -1,6 +1,8 @@
 # PyQuest
 
-A browser game for revising Data Science & AI: **38 coding challenges + 60 exam-style MCQs** across six modules, with a timed mock exam, a scratch pad and progress that syncs across your devices.
+A browser game for revising Data Science & AI: an in-depth **Learn** tutorial (W3Schools-style chapters with diagrams, runnable examples and quick checks), **38 coding challenges + 60 exam-style MCQs** across six modules, a timed mock exam, a scratch pad, and progress that syncs across your devices.
+
+**Learn mode, so far:** Module 1 · Python Foundations has 17 chapters, 89 runnable examples, 45 quick checks and 19 diagrams, covering getting started, variables and types, numbers and operators, strings, conditions, loops, lists, tuples and sets, dictionaries, functions, iterators and generators, modules and pip, errors, OOP, files/CSV/JSON, Pydantic and APIs. Modules 2–6 are listed in the app and are being written next.
 
 | Module | Region | Coding levels | Quiz |
 |---|---|---|---|

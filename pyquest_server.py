@@ -23,7 +23,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PAGE = next((os.path.join(HERE, n) for n in ('index.html', 'pyquest.html') if os.path.exists(os.path.join(HERE, n))), os.path.join(HERE, 'index.html'))
 TIMEOUT = 20
 SENTINEL = '@@PYQUEST-RESULT@@'
-PKGS = {'numpy': 'numpy', 'pandas': 'pandas', 'scikit-learn': 'scikit-learn'}
+PKGS = {'numpy': 'numpy', 'pandas': 'pandas', 'scikit-learn': 'scikit-learn', 'pydantic': 'pydantic'}
 
 
 def load_harness():
